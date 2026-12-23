@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Booking Success</title>
+    <style>
+        body { font-family: Arial; text-align: center; background: #111; color: white; }
+        .box { background: white; color: black; width: 320px; margin: 60px auto; padding: 20px; border-radius: 10px; }
+        a { color: red; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>Booking Success</h1>
+        <p>Name: <b th:text="${name}"></b></p>
+        <p>Movie: <b th:text="${movie}"></b></p>
+        <p>Tickets: <b th:text="${tickets}"></b></p>
+        <p>Total: Rs.<b th:text="${total}"></b></p>
+        <a href="/">Book Again</a>
+    </div>
+</body>
+</html>

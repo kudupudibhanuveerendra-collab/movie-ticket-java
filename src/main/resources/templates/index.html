@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Movie Ticket Booking</title>
+    <style>
+        body { font-family: Arial; text-align: center; background: #111; color: white; }
+        form { background: white; color: black; width: 320px; margin: 40px auto; padding: 20px; border-radius: 10px; }
+        input, select, button { width: 90%; padding: 10px; margin: 8px; }
+        button { background: red; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Movie Ticket Booking</h1>
+    <p>Java + Spring Boot + Docker + Jenkins</p>
+    <form action="/book" method="post">
+        <input name="name" placeholder="Your Name" required>
+        <select name="movie">
+            <option th:each="m : ${movies}" th:value="${m}" th:text="${m}"></option>
+        </select>
+        <input name="tickets" type="number" min="1" max="10" value="1" required>
+        <button type="submit">Book Ticket - Rs.200</button>
+    </form>
+</body>
+</html>
